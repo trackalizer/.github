@@ -9,4 +9,4 @@ the web and in an Android app. One container, one SQLite file, and your data sta
 - Website: [trackalizer.de](https://trackalizer.de)
 - Documentation (German and English): [docs.trackalizer.de](https://docs.trackalizer.de)
 
-Trackalizer is free software under the MIT license. The source code will be published here soon.
+Trackalizer is free software under the GNU AGPL-3.0. The source code will be published here soon.
