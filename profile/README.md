@@ -8,5 +8,9 @@ the web and in an Android app. One container, one SQLite file, and your data sta
 
 - Website: [trackalizer.de](https://trackalizer.de)
 - Documentation (German and English): [docs.trackalizer.de](https://docs.trackalizer.de)
+- Source code: [trackalizer/trackalizer](https://github.com/trackalizer/trackalizer) –
+  first alpha release [v0.1.0](https://github.com/trackalizer/trackalizer/releases/tag/v0.1.0)
+- Install: [docker compose quick start](https://docs.trackalizer.de/en/start/installation.html)
 
-Trackalizer is free software under the GNU AGPL-3.0. The source code will be published here soon.
+Trackalizer is free software under the GNU AGPL-3.0. It is in alpha: expect breaking changes
+between 0.x releases.
